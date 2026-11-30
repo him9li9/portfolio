@@ -505,6 +505,38 @@ export function CaseStudyPage() {
             </div>
             <span aria-hidden="true" className="block w-space-4 shrink-0 sm:hidden" />
           </div>
+
+          <div className="case-visual-spacing relative left-1/2 flex w-screen -translate-x-1/2 flex-col gap-space-8 bg-secondary px-space-4 py-space-8 sm:w-[calc(100vw-32px)] sm:max-w-[1000px] sm:rounded-[12px] sm:px-space-8 sm:py-space-10">
+            <div className="flex flex-col justify-between gap-space-4 sm:flex-row sm:items-end">
+              <div className="flex flex-col gap-space-2">
+                <p className="text-caption-14 text-secondary">ПУТЬ ДО ПЕРВОГО ЗВОНКА</p>
+                <div className="flex items-baseline gap-space-4">
+                  <span className="text-[64px] font-semibold leading-none tracking-[-0.06em] text-primary sm:text-[96px]">8</span>
+                  <span className="text-[42px] leading-none text-secondary sm:text-[64px]">→</span>
+                  <span className="text-[64px] font-semibold leading-none tracking-[-0.06em] text-primary sm:text-[96px]">3</span>
+                  <span className="text-body-16 text-secondary">шага</span>
+                </div>
+              </div>
+              <p className="max-w-[320px] text-body-18">
+                Убрала переходы в веб, сделала стоимость прозрачной и добавила выход из ошибок.
+              </p>
+            </div>
+
+            <div className="grid gap-space-3 sm:grid-cols-2">
+              <div className="flex flex-col gap-space-3 rounded-[8px] border border-border-elevated p-space-4">
+                <p className="text-body-16 text-secondary">Было</p>
+                <p className="text-body-18">Подключение через веб-кабинет</p>
+                <p className="text-body-18">Цена только после ввода номера</p>
+                <p className="text-body-18">Ошибка без следующего шага</p>
+              </div>
+              <div className="flex flex-col gap-space-3 rounded-[8px] bg-primary p-space-4">
+                <p className="text-body-16 text-secondary">Стало</p>
+                <p className="text-body-18">Подключение и статусы в приложении</p>
+                <p className="text-body-18">Стоимость до звонка</p>
+                <p className="text-body-18">Действие прямо в ошибке</p>
+              </div>
+            </div>
+          </div>
         </motion.section>
 
         <motion.section
@@ -513,33 +545,18 @@ export function CaseStudyPage() {
           variants={item}
           className="scroll-mt-space-16 case-section-stack"
         >
-          <div className="case-h3-stack case-h3-offset">
-            <h3 className="text-h3">Моя роль</h3>
-            <p className="text-body-18">
-              В команде MVP отвечала за путь до первого звонка: регистрацию, подключение номера,
-              тарификацию и поддержку.
-            </p>
-          </div>
-
-          <div className="case-h3-stack case-h3-offset">
-            <h3 className="text-h3">Проблема</h3>
-            <div className="case-text-stack text-body-18">
-              <p>
-                Для подключения номера пользователь переходил из приложения в веб-кабинет и ждал
-                проверки без понятного статуса.
-              </p>
-              <p>
-                Стоимость звонка заранее не показывалась, а ошибки не объясняли, как продолжить.
+          <div className="grid gap-space-6 sm:grid-cols-2 sm:gap-space-8">
+            <div className="case-h3-stack case-h3-offset">
+              <h3 className="text-h3">Моя роль</h3>
+              <p className="text-body-18">
+                Отвечала за путь до первого звонка: регистрацию, подключение номера,
+                тарификацию и поддержку.
               </p>
             </div>
-          </div>
-
-          <div className="case-h3-stack case-h3-offset">
-            <h3 className="text-h3">Задача</h3>
-            <div className="case-text-stack text-body-18">
-              <p>
-                Упростить активацию: провести пользователя от регистрации до первого успешного звонка
-                без переходов в веб и тупиков.
+            <div className="case-h3-stack case-h3-offset">
+              <h3 className="text-h3">Задача</h3>
+              <p className="text-body-18">
+                Помочь пользователю совершить первый звонок без переходов в веб и тупиков.
               </p>
             </div>
           </div>
@@ -927,36 +944,24 @@ export function CaseStudyPage() {
           variants={item}
           className="scroll-mt-space-16 case-h2-stack case-results-stack"
         >
-          <h2 className="text-h2">Результаты</h2>
+          <h2 className="text-h2">Что проверили</h2>
           <div className="case-content-stack">
-            <div className="flex flex-col gap-space-6 text-body-18">
-              <div className="case-point-stack gap-space-6">
-                <p className="text-body-18-semibold">8 → 3 шага до первого звонка</p>
-                <p>
-                  Упростила спроектированный путь активации: объединила регистрацию, подключение
-                  и переход к звонку внутри приложения.
-                </p>
+            <div className="grid gap-space-4 sm:grid-cols-3">
+              <div className="flex flex-col gap-space-2 border-t border-border-elevated pt-space-4">
+                <p className="text-body-18-semibold">Регистрация</p>
+                <p className="text-body-16">После тестов убрала тупик на экране успеха.</p>
               </div>
-              <div className="case-point-stack gap-space-6">
-                <p className="text-body-18-semibold">Меньше тупиков в сценарии</p>
-                <p>
-                  Вместо сообщений об ошибках без продолжения добавила конкретные действия:
-                  повторить авторизацию, пополнить баланс или обратиться в поддержку.
-                </p>
+              <div className="flex flex-col gap-space-2 border-t border-border-elevated pt-space-4">
+                <p className="text-body-18-semibold">Стоимость</p>
+                <p className="text-body-16">Цена видна до звонка, в том числе через контакты.</p>
               </div>
-              <div className="case-point-stack gap-space-6">
-                <p className="text-body-18-semibold">Итерации по результатам тестов</p>
-                <p>
-                  Переработала экран успеха после регистрации: объединила подтверждение с
-                  оформлением заказа, чтобы следующий шаг был заметен и понятен.
-                </p>
+              <div className="flex flex-col gap-space-2 border-t border-border-elevated pt-space-4">
+                <p className="text-body-18-semibold">Ошибки</p>
+                <p className="text-body-16">Для каждого состояния есть следующий шаг.</p>
               </div>
             </div>
-            <p className="text-body-18">
-              Влияние на конверсию в первый звонок и удержание не замерялось.
-            </p>
-            <p className="text-body-18">
-              После релиза в бэклог вошли избранные контакты, повтор звонка и уведомления о балансе.
+            <p className="text-caption-14 text-secondary">
+              8 → 3 — сокращение спроектированного пути. Влияние на конверсию и удержание отдельно не измерялось.
             </p>
           </div>
         </motion.section>
