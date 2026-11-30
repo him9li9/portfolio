@@ -314,7 +314,7 @@ export function WorkCasePage() {
         variants={container}
         initial="hidden"
         animate="show"
-        className="flex w-full flex-col gap-[140px] px-space-4 pb-[40px] pt-[140px] sm:mx-auto sm:max-w-[800px] sm:px-0"
+        className="mx-auto flex w-full max-w-[832px] flex-col gap-[140px] px-space-4 pb-[40px] pt-[140px]"
       >
         <motion.section
           id="overview"
@@ -335,6 +335,20 @@ export function WorkCasePage() {
               уровень клиентского сервиса.
             </p>
           </div>
+
+          <a
+            href="#results"
+            onClick={(event) => handleSectionNavClick(event, "results")}
+            className="group flex w-full items-center gap-space-3 rounded-xl border border-border-elevated px-space-4 py-space-3 hover:bg-elevated focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 sm:gap-space-4"
+          >
+            <span className="shrink-0 text-[28px] font-semibold leading-none tabular-nums sm:text-[32px]">
+              2,5×
+            </span>
+            <span className="min-w-0 flex-1 text-body-16 text-secondary">
+              Меньше ошибок на продакшене за первые 3 месяца
+            </span>
+            <span aria-hidden="true" className="shrink-0 text-body-18 text-secondary group-hover:text-primary">↓</span>
+          </a>
 
           <div className="case-visual-spacing relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2">
             <button
@@ -971,26 +985,26 @@ export function WorkCasePage() {
         >
           <h2 className="text-h2">Результаты</h2>
           <div className="case-content-stack">
-            <div className="flex flex-col gap-space-6 text-body-18">
-              <div className="case-point-stack gap-space-6">
+            <div className="grid gap-space-6 text-body-16 sm:grid-cols-3">
+              <div className="flex min-w-0 flex-col gap-space-2 border-t border-border-elevated pt-space-3">
+                <p className="text-body-18-semibold">Меньше ошибок</p>
+                <p>
+                  За первые 3 месяца после изменений количество ошибок на продакшене снизилось в 2,5
+                  раза.
+                </p>
+              </div>
+              <div className="flex min-w-0 flex-col gap-space-2 border-t border-border-elevated pt-space-3">
                 <p className="text-body-18-semibold">2 → 1 workspace</p>
                 <p>
                   Объединила поиск сценария, создание и настройку элементов и публикацию в одном рабочем
                   пространстве, убрав переключение между экранами.
                 </p>
               </div>
-              <div className="case-point-stack gap-space-6">
+              <div className="flex min-w-0 flex-col gap-space-2 border-t border-border-elevated pt-space-3">
                 <p className="text-body-18-semibold">Self-service</p>
                 <p>
                   Сделала изменения доступными без участия разработки — менеджер получил возможность
                   самостоятельно работать со сценарием от создания до публикации.
-                </p>
-              </div>
-              <div className="case-point-stack gap-space-6">
-                <p className="text-body-18-semibold">Меньше ошибок</p>
-                <p>
-                  За первые 3 месяца после изменений количество ошибок на продакшене снизилось в 2,5
-                  раза.
                 </p>
               </div>
             </div>
@@ -1020,7 +1034,7 @@ export function WorkCasePage() {
         </motion.nav>
       </motion.div>
 
-      <nav className="pointer-events-none fixed right-6 top-1/2 z-10 hidden -translate-y-1/2 flex-col gap-space-3 lg:flex">
+      <nav className="pointer-events-none fixed right-6 top-1/2 z-10 hidden -translate-y-1/2 flex-col gap-space-3 xl:flex">
         {[
           { id: "overview", label: "О проекте" },
           { id: "discovery", label: "Дискавери" },
