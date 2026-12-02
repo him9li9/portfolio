@@ -313,7 +313,7 @@ export function HomePage() {
                 <div className="flex w-full flex-col items-start gap-space-2">
                   <div className="h-px w-full bg-border-elevated" />
                   <p className="w-full max-w-[500px] text-body-18 text-primary">
-                    Спроектировала единый workspace для самостоятельной работы менеджеров со сценариями звонков.
+                    Визуальный конструктор для самостоятельной автоматизации бизнес-процессов. Концепт адаптации для VTB.
                   </p>
                   <div className="flex flex-wrap items-start gap-space-2">
                     <span className="rounded-full bg-chips px-space-3 py-space-1 text-body-16 text-secondary-elevated">
