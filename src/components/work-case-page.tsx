@@ -324,16 +324,12 @@ export function WorkCasePage() {
         >
           <div className="flex flex-col gap-space-4 text-primary">
             <div className="flex flex-col gap-space-1">
-              <h1 className="text-h1">VTB</h1>
+              <h1 className="text-h1">Конструктор бизнес-процессов</h1>
               <p className="text-body-16 text-secondary">
-                Продуктовый дизайнер · 2023 — 2024
+                Enterprise · B2B · Low-code
               </p>
             </div>
-            <p className="text-body-18">
-              B2B-платформа для автоматизации контакт-центров. Используется в банках, клиниках,
-              образовательных продуктах и ритейле — везде, где важна скорость обработки обращений и
-              уровень клиентского сервиса.
-            </p>
+            <p className="text-body-18">Визуальный конструктор, который позволяет бизнес-командам самостоятельно создавать, настраивать и изменять процессы без участия разработки. Кейс основан на реальном проекте KOMPaaS; VTB — контекст концептуальной адаптации.</p>
           </div>
 
           <a
@@ -345,7 +341,7 @@ export function WorkCasePage() {
               2,5×
             </span>
             <span className="min-w-0 flex-1 text-body-16 text-secondary">
-              Меньше ошибок на продакшене за первые 3 месяца
+              Меньше ошибок в исходном продукте за 3 месяца
             </span>
             <span aria-hidden="true" className="shrink-0 text-body-18 text-secondary group-hover:text-primary">↓</span>
           </a>
@@ -383,29 +379,17 @@ export function WorkCasePage() {
         >
           <div className="case-h3-stack case-h3-offset">
             <h3 className="text-h3">Моя роль</h3>
-            <p className="text-body-18">
-              Я работала над одним из продуктов платформы — конструктором сценариев звонков. Отвечала
-              за исследование текущего процесса и проектирование редактора: навигации, создания и
-              настройки элементов, работы со сложными схемами и публикации изменений.
-            </p>
+            <p className="text-body-18">Исследовала пользовательские сценарии, проектировала редактор, проверяла решения и готовила спецификации для разработки.</p>
           </div>
 
           <div className="case-h3-stack case-h3-offset">
             <h3 className="text-h3">Проблема</h3>
-            <p className="text-body-18">
-              Любые изменения в сценариях требовали участия разработки и занимали часы или дни. Из-за
-              этого сценарии не успевали адаптироваться под изменения процессов, росли операционные
-              затраты и риск ошибок в продакшене. Для клиентов с SLA это было особенно критично:
-              задержки и ошибки могли напрямую влиять на качество обслуживания.
-            </p>
+            <p className="text-body-18">Изменения сценариев требовали участия разработчиков и занимали часы или дни. Это замедляло операционные изменения и повышало риск ошибок.</p>
           </div>
 
           <div className="case-h3-stack case-h3-offset">
             <h3 className="text-h3">Задача</h3>
-            <p className="text-body-18">
-              Нужно было снизить зависимость клиентов от разработки и сделать понятный редактор, в
-              котором менеджеры смогут самостоятельно находить, изменять и публиковать сценарии.
-            </p>
+            <p className="text-body-18">Дать бизнес-командам возможность самостоятельно создавать, редактировать и публиковать процессы.</p>
           </div>
         </motion.section>
 
@@ -416,21 +400,13 @@ export function WorkCasePage() {
           className="scroll-mt-space-16 case-section-stack"
         >
           <div className="case-h2-stack">
-            <h2 className="text-h2">Дискавери</h2>
-            <p className="text-body-18">
-              Чтобы разобраться, как менеджеры работают со сценариями в текущей версии, я изучила
-              реальные сценарии и обращения в поддержку, сравнила workflow-конструкторы и обсудила
-              ограничения с поддержкой и разработкой. Цель — определить, что мешает менеджерам
-              самостоятельно находить, изменять и публиковать сценарии.
-            </p>
+            <h2 className="text-h2">Исследование</h2>
+            <p className="text-body-18">Изучила рабочие сценарии, обращения в поддержку и workflow-конструкторы. Обсудила ограничения с поддержкой и разработкой.</p>
           </div>
 
           <div className="case-h3-stack case-h3-offset">
             <h3 className="text-h3">Анализ текущей версии</h3>
-            <p className="text-body-18">
-              В текущем процессе выделила несколько проблемных зон, которые усложняли
-              самостоятельную работу менеджеров со сценариями:
-            </p>
+
           </div>
 
           <div className="case-figure-stack case-visual-spacing relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2 items-center">
@@ -465,25 +441,15 @@ export function WorkCasePage() {
           </div>
 
           <div className="case-point-stack">
-            <p className="text-body-18-semibold">1.&nbsp;Сценариями неудобно управлять</p>
-            <p className="text-body-18">
-              Список сценариев в сайдбаре ограничен по высоте, отсутствовал поиск и группировка.
-            </p>
-            <p className="text-body-18-italic">
-              → Приходилось долго искать нужный сценарий, при этом было непонятно, какие можно
-              безопасно редактировать, а какие уже используются.
-            </p>
+            <p className="text-body-18-semibold">1.&nbsp;Сложная навигация</p>
+            <p className="text-body-18">Без поиска, группировки и статусов сложно найти процесс и понять, безопасно ли его менять.</p>
+
           </div>
 
           <div className="case-point-stack">
-            <p className="text-body-18-semibold">2.&nbsp;Настройка разделена между экранами</p>
-            <p className="text-body-18">
-              Создание элемента, его настройка и добавление на canvas происходили в разных местах.
-            </p>
-            <p className="text-body-18-italic">
-              → Из-за этого терялся контекст и не всегда было понятно, как отдельный блок влияет на
-              сценарий целиком.
-            </p>
+            <p className="text-body-18-semibold">2.&nbsp;Потеря контекста</p>
+            <p className="text-body-18">Создание, настройка и добавление блоков разнесены по экранам.</p>
+
           </div>
 
           <div className="case-visual-spacing relative left-1/2 flex w-screen max-w-[1000px] -translate-x-1/2 flex-col items-center bg-secondary px-space-4 py-space-8 sm:w-[calc(100vw-32px)] sm:rounded-[12px] sm:px-space-6">
@@ -518,41 +484,22 @@ export function WorkCasePage() {
           </div>
 
           <div className="case-point-stack">
-            <p className="text-body-18-semibold">3.&nbsp;Сложности с библиотекой элементов</p>
-            <p className="text-body-18">
-              Элементы не были сгруппированы по сценариям использования, а названия не всегда
-              отражали их поведение.
-            </p>
-            <p className="text-body-18-italic">
-              → Пользователи выбирали элементы методом проб и ошибок, часто добавляя лишние, которые
-              потом не использовались и перегружали схему.
-            </p>
+            <p className="text-body-18-semibold">3.&nbsp;Неочевидная библиотека</p>
+            <p className="text-body-18">Без группировки и понятных названий пользователи выбирали блоки методом проб и ошибок.</p>
+
           </div>
 
           <div className="case-point-stack">
-            <p className="text-body-18-semibold">4.&nbsp;Сценарии не масштабируются</p>
-            <p className="text-body-18">
-              По мере роста схемы связи пересекались, ветки накладывались друг на друга, а основной
-              поток было сложно отличить от второстепенных.
-            </p>
-            <p className="text-body-18-italic">
-              → Трудно быстро понять логику или внести изменения без риска сломать структуру.
-            </p>
+            <p className="text-body-18-semibold">4.&nbsp;Сложные схемы</p>
+            <p className="text-body-18">Пересечения связей и наложение веток затрудняли чтение и редактирование больших процессов.</p>
+
           </div>
 
-          <p className="text-body-18">
-            В итоге пользователи не воспринимали сценарий как единую систему и избегали
-            самостоятельных изменений: без тестирования и явной публикации было непонятно, когда
-            правки повлияют на реальные звонки.
-          </p>
+          <p className="text-body-18">Правки сразу затрагивали рабочие сценарии — пользователи избегали самостоятельных изменений.</p>
 
           <div className="case-h3-stack case-h3-offset">
             <h3 className="text-h3">Анализ конкурентов</h3>
-            <p className="text-body-18">
-              Чтобы понять, как упростить работу с конструктором, я изучила прямых конкурентов и
-              решения из смежных областей. Сравнивала подходы к визуализации сценариев,
-              редактированию, работе со сложной логикой и публикацией сценариев.
-            </p>
+            <p className="text-body-18">Сравнила подходы к навигации, визуализации сложной логики, редактированию и публикации.</p>
           </div>
 
           <div className="case-visual-spacing relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2">
@@ -581,10 +528,7 @@ export function WorkCasePage() {
             </button>
           </div>
 
-          <p className="text-body-18">
-            Гипотезы помогли определить основные направления работы, но в процессе проверки на
-            реальных сценариях они могли уточняться и корректироваться.
-          </p>
+
         </motion.section>
 
         <motion.section
@@ -594,80 +538,10 @@ export function WorkCasePage() {
           className="scroll-mt-space-16 case-section-stack"
         >
           <div className="case-h2-stack">
-            <h2 className="text-h2">Проектирование</h2>
-            <p className="text-body-18">
-              Проектирование строилось вокруг трёх ключевых принципов:
-            </p>
-          </div>
-
-          <div className="flex flex-col gap-space-3 md:grid md:grid-cols-3">
-            <div className="flex flex-col items-start gap-space-4 rounded-[20px] bg-card p-space-6 md:min-w-0">
-              <div className="flex h-[38px] w-full items-center gap-space-3">
-                <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-full bg-elevated-accent text-h4 text-primary">
-                  1
-                </div>
-                <div className="flex min-w-0 flex-1 flex-col gap-0">
-                  <p className="text-body-18-semibold text-primary">Understand</p>
-                  <p className="text-[14px] font-normal leading-[17px] text-[#828282]">Понять сценарий</p>
-                </div>
-              </div>
-              <p className="w-full text-[14px] leading-[160%] text-primary">
-                Быстро считать структуру сценария и понять, как он работает.
-              </p>
-              <div className="flex w-full flex-col gap-space-1 text-[14px] leading-[160%] text-primary">
-                <p>• Группировка элементов</p>
-                <p>• Понятные названия</p>
-              </div>
-            </div>
-
-            <div className="flex flex-col items-start gap-space-4 rounded-[20px] bg-card p-space-6 md:min-w-0">
-              <div className="flex h-[38px] w-full items-center gap-space-3">
-                <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-full bg-elevated-accent text-h4 text-primary">
-                  2
-                </div>
-                <div className="flex min-w-0 flex-1 flex-col gap-0">
-                  <p className="text-body-18-semibold text-primary">Edit</p>
-                  <p className="text-[14px] font-normal leading-[17px] text-[#828282]">Внести изменения</p>
-                </div>
-              </div>
-              <p className="w-full text-[14px] leading-[160%] text-primary">
-                Внести изменения без лишних переходов и потери контекста.
-              </p>
-              <div className="flex w-full flex-col gap-space-1 text-[14px] leading-[160%] text-primary">
-                <p>• Создание и настройка элементов на схеме</p>
-                <p>• Inline-редактирование</p>
-              </div>
-            </div>
-
-            <div className="flex flex-col items-start gap-space-4 rounded-[20px] bg-card p-space-6 md:min-w-0">
-              <div className="flex h-[38px] w-full items-center gap-space-3">
-                <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-full bg-elevated-accent text-h4 text-primary">
-                  3
-                </div>
-                <div className="flex min-w-0 flex-1 flex-col gap-0">
-                  <p className="text-body-18-semibold text-primary">Publish</p>
-                  <p className="text-[14px] font-normal leading-[17px] text-[#828282]">Опубликовать</p>
-                </div>
-              </div>
-              <p className="w-full text-[14px] leading-[160%] text-primary">
-                Понять, какие изменения уже влияют на звонки.
-              </p>
-              <div className="flex w-full flex-col gap-space-1 text-[14px] leading-[160%] text-primary">
-                <div>
-                  <p>• Статусы для сценариев</p>
-                  <p>(черновик / опубликовано)</p>
-                </div>
-                <p>• Публикация изменений</p>
-              </div>
-            </div>
+            <h2 className="text-h2">Пользовательский сценарий</h2>
           </div>
 
           <div className="case-content-stack">
-            <p className="text-body-18">
-              В итоговом решении нужно было учесть, что пользователям важно понимать, когда сценарий
-              опубликован и какие изменения уже влияют на реальные звонки.
-            </p>
-
             <div className="case-h3-stack case-h3-offset">
               <h3 className="text-h3">Было</h3>
               <p className="text-body-18">
@@ -677,9 +551,7 @@ export function WorkCasePage() {
                 <span className="line-through">Возвращается на сценарий</span> → Добавляет
                 элемент на схему
               </p>
-              <p className="text-body-18-italic">
-                Действия разорваны между экранами, а изменения сразу влияют на рабочий сценарий.
-              </p>
+              <p className="text-body-18-italic">6 этапов, переключение между экранами.</p>
             </div>
 
             <div className="case-h3-stack case-h3-offset">
@@ -689,16 +561,10 @@ export function WorkCasePage() {
                   Создаёт сценарий → Добавляет и настраивает элементы на схеме → Публикует изменения
                 </p>
               </div>
-              <p className="text-body-18-italic">
-                Работа происходит в едином контексте, а публикация становится отдельным и более
-                осознанным действием.
-              </p>
+              <p className="text-body-18-italic">3 этапа в едином рабочем пространстве.</p>
             </div>
 
-            <p className="text-body-18">
-              <span className="text-body-18-semibold">Пользователь больше не теряет контекст</span>
-              {` — создание, настройка и публикация сценария происходят на одном экране. Это позволило системно закрыть как проблемы восприятия, так и страх ошибок, чтобы менеджер мог работать самостоятельно.`}
-            </p>
+
           </div>
         </motion.section>
 
@@ -709,13 +575,8 @@ export function WorkCasePage() {
           className="scroll-mt-space-16 case-section-stack"
         >
           <div className="case-h2-stack">
-            <h2 className="text-h2">Решение и тесты</h2>
-            <p className="text-body-18">
-              Работая над редактором я проверяла, насколько менеджеры понимают структуру сценария,
-              могут вносить изменения самостоятельно и не боятся публиковать обновления. После каждой
-              итерации я обсуждала спорные места с командой, чтобы решение оставалось понятным и
-              реализуемым.
-            </p>
+            <h2 className="text-h2">Ключевые решения</h2>
+            <p className="text-body-18">Проверяла, могут ли пользователи самостоятельно разобраться в логике процесса, изменить его и опубликовать.</p>
           </div>
 
           <div className="case-figure-stack case-visual-spacing relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2 items-center">
@@ -752,14 +613,9 @@ export function WorkCasePage() {
           <div className="case-numbered-points">
           <div className="case-content-stack case-numbered-media-point">
             <div className="case-point-stack text-body-18">
-              <p className="text-body-18-semibold">1.&nbsp;Организовать сценарии</p>
-              <p>
-                Я сохранила привычную модель списка и улучшила навигацию по сценариям: добавила
-                группировку по проектам, поиск, статусы и быстрые действия.
-              </p>
-              <p className="italic">
-                → Пользователь быстрее находит нужный сценарий и понимает его текущее состояние.
-              </p>
+              <p className="text-body-18-semibold">1.&nbsp;Управление процессами</p>
+              <p>Добавила поиск, группировку, статусы и быстрые действия для навигации по процессам.</p>
+
             </div>
 
             <div className="relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2">
@@ -791,16 +647,9 @@ export function WorkCasePage() {
 
           <div className="case-content-stack case-numbered-media-point">
             <div className="case-point-stack text-body-18">
-              <p className="text-body-18-semibold">2.&nbsp;Сделать элементы понятнее</p>
-              <p>
-                Во время тестов пользователи часто выбирали элементы по названию и не всегда
-                понимали разницу между ними. Чтобы это исправить, я провела карточную сортировку,
-                сгруппировала элементы по сценариям использования и добавила описания, объясняющие
-                поведение блока.
-              </p>
-              <p className="italic">
-                → Пользователям стало проще выбрать нужный элемент и добавить его на схему.
-              </p>
+              <p className="text-body-18-semibold">2.&nbsp;Библиотека элементов</p>
+              <p>По результатам карточной сортировки сгруппировала блоки по назначению и добавила описания их поведения.</p>
+
             </div>
 
             <div className="relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2">
@@ -833,21 +682,10 @@ export function WorkCasePage() {
           <div className="flex flex-col gap-space-6">
           <div className="case-content-stack case-numbered-media-point">
             <div className="case-point-stack text-body-18">
-              <p className="text-body-18-semibold">3.&nbsp;Вернуть пользователю контекст</p>
-              <p>
-                Перенесла создание и настройку блоков прямо в canvas, чтобы пользователь мог
-                добавлять элементы на схему, редактировать их и сразу увидеть как изменения влияют
-                на сценарий.
-              </p>
-              <p>
-                Для сложных настроек оставили модальные окна, это стало компромиссом между скоростью
-                редактирования и более точной настройкой элементов, когда это действительно
-                необходимо.
-              </p>
-              <p className="italic">
-                → Сократилось количество переходов между экранами, а работа с элементами стала
-                единым процессом.
-              </p>
+              <p className="text-body-18-semibold">3.&nbsp;Редактирование на канвасе</p>
+              <p>Создание и настройка блоков происходят прямо на схеме. Для сложных настроек сохранила модальные окна.</p>
+
+
             </div>
 
             <div className="case-figure-stack relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2 items-center">
@@ -884,15 +722,9 @@ export function WorkCasePage() {
 
           <div className="case-content-stack case-numbered-media-point">
             <div className="case-point-stack text-body-18">
-              <p className="text-body-18-semibold">4.&nbsp;Сделать большие сценарии читаемыми</p>
-              <p>
-                Чтобы большие флоу было проще читать, я упростила вторичные ветки, добавила
-                подсветку связей между блоками, minimap и панель для навигации по схеме.
-              </p>
-              <p className="italic">
-                → Пользователю стало проще ориентироваться в структуре сценария, отличать основной
-                флоу от второстепенных веток и понимать, какие участки затронет изменение.
-              </p>
+              <p className="text-body-18-semibold">4.&nbsp;Управление сложной логикой</p>
+              <p>Упростила вторичные ветки, добавила подсветку связей, minimap и навигацию по схеме.</p>
+
             </div>
 
             <div className="relative left-1/2 w-[calc(100vw-32px)] max-w-[800px] -translate-x-1/2">
@@ -925,16 +757,9 @@ export function WorkCasePage() {
 
           <div className="case-content-stack case-numbered-media-point">
             <div className="case-point-stack text-body-18">
-              <p className="text-body-18-semibold">5.&nbsp;Сделать публикацию предсказуемой</p>
-              <p>
-                Ранее менеджеры не всегда понимали, какие изменения уже влияют на реальные звонки, а
-                какие ещё находятся в работе. Поэтому я добавила статусы сценария (draft / published)
-                и вынесла публикацию как отдельное действие.
-              </p>
-              <p className="italic">
-                → Пользователь видит, находится сценарий в черновике или уже опубликован, и понимает,
-                когда изменения попадут в работу.
-              </p>
+              <p className="text-body-18-semibold">5.&nbsp;Контролируемая публикация</p>
+              <p>Разделила черновик и опубликованную версию: правки не затрагивают рабочий процесс до публикации.</p>
+
             </div>
 
             <div className="flex flex-col gap-space-6">
@@ -967,11 +792,7 @@ export function WorkCasePage() {
               </p>
             </div>
 
-            <p className="text-body-18">
-              Полноценное тестирование и историю версий вынесли в следующий этап. После проверки
-              редактирования и публикации с клиентскими кейсами я подготовила финальные макеты и
-              спецификации для передачи в разработку.
-            </p>
+            <p className="text-body-18">Историю версий и полноценное тестирование процессов вынесли в следующий этап.</p>
             </div>
           </div>
           </div>
@@ -983,36 +804,24 @@ export function WorkCasePage() {
           variants={item}
           className="scroll-mt-space-16 case-h2-stack case-results-stack"
         >
-          <h2 className="text-h2">Результаты</h2>
+          <h2 className="text-h2">Результаты исходного проекта</h2>
           <div className="case-content-stack">
             <div className="grid gap-space-6 text-body-16 sm:grid-cols-3">
               <div className="flex min-w-0 flex-col gap-space-2 border-t border-border-elevated pt-space-3">
-                <p className="text-body-18-semibold">Меньше ошибок</p>
-                <p>
-                  За первые 3 месяца после изменений количество ошибок на продакшене снизилось в 2,5
-                  раза.
-                </p>
+                <p className="text-body-18-semibold">2,5× меньше ошибок</p>
+                <p>Снижение числа ошибок в продакшене за первые три месяца.</p>
               </div>
               <div className="flex min-w-0 flex-col gap-space-2 border-t border-border-elevated pt-space-3">
-                <p className="text-body-18-semibold">2 → 1 workspace</p>
-                <p>
-                  Объединила поиск сценария, создание и настройку элементов и публикацию в одном рабочем
-                  пространстве, убрав переключение между экранами.
-                </p>
+                <p className="text-body-18-semibold">6 → 3 этапа</p>
+                <p>Создание сценария в едином рабочем пространстве (сравнение флоу до и после).</p>
               </div>
               <div className="flex min-w-0 flex-col gap-space-2 border-t border-border-elevated pt-space-3">
                 <p className="text-body-18-semibold">Self-service</p>
-                <p>
-                  Сделала изменения доступными без участия разработки — менеджер получил возможность
-                  самостоятельно работать со сценарием от создания до публикации.
-                </p>
+                <p>Самостоятельное управление процессами без участия разработки.</p>
               </div>
             </div>
 
-            <p className="text-body-18">
-              После запуска продолжила развивать редактор с учётом реальных клиентских сценариев:
-              расширила библиотеку элементов, доработала масштабирование и версионность.
-            </p>
+            <p className="text-body-18">После запуска развивала библиотеку элементов, масштабирование и версионность.</p>
           </div>
         </motion.section>
 
@@ -1037,9 +846,9 @@ export function WorkCasePage() {
       <nav className="pointer-events-none fixed right-6 top-1/2 z-10 hidden -translate-y-1/2 flex-col gap-space-3 xl:flex">
         {[
           { id: "overview", label: "О проекте" },
-          { id: "discovery", label: "Дискавери" },
-          { id: "design", label: "Проектирование" },
-          { id: "solution", label: "Решение и тесты" },
+          { id: "discovery", label: "Исследование" },
+          { id: "design", label: "Сценарий" },
+          { id: "solution", label: "Ключевые решения" },
           { id: "results", label: "Результаты" },
         ].map((item) => (
           <a
