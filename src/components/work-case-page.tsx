@@ -21,7 +21,7 @@ const assets = {
 
 const zoomImages = {
   hero: {
-    alt: "KOMPaaS canvas",
+    alt: "VTB canvas",
     src: assets.hero,
     mediaType: "image",
     width: 2400,
@@ -324,7 +324,7 @@ export function WorkCasePage() {
         >
           <div className="flex flex-col gap-space-4 text-primary">
             <div className="flex flex-col gap-space-1">
-              <h1 className="text-h1">KOMPaaS</h1>
+              <h1 className="text-h1">VTB</h1>
               <p className="text-body-16 text-secondary">
                 Продуктовый дизайнер · 2023 — 2024
               </p>
@@ -355,10 +355,10 @@ export function WorkCasePage() {
               type="button"
               className="group relative block w-full cursor-zoom-in"
               onClick={() => setOpenImage("hero")}
-              aria-label="Увеличить схему KOMPaaS canvas"
+              aria-label="Увеличить схему VTB canvas"
             >
               <Image
-                alt="KOMPaaS canvas"
+                alt="VTB canvas"
                 src={assets.hero}
                 width={800}
                 height={500}
@@ -727,7 +727,7 @@ export function WorkCasePage() {
                 aria-label="Увеличить схему единого рабочего пространства"
               >
                 <Image
-                  alt="KOMPaaS solution overview"
+                  alt="VTB solution overview"
                   src={assets.hero}
                   width={800}
                   height={500}
