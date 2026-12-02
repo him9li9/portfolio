@@ -282,12 +282,12 @@ export function HomePage() {
               <Link
                 href="/work"
                 prefetch={false}
-                aria-label="Открыть кейс KOMPaaS"
+                aria-label="Открыть кейс VTB"
                 className="group block w-full"
               >
                 <div className="relative w-full overflow-hidden rounded-[8px] sm:left-1/2 sm:w-[900px] sm:-translate-x-1/2">
                   <Image
-                    alt="KOMPaaS canvas preview"
+                    alt="VTB canvas preview"
                     src={assets.vpbxCanvas}
                     width={2400}
                     height={1500}
@@ -300,7 +300,7 @@ export function HomePage() {
 
               <div className="flex w-full flex-col items-start gap-space-2 sm:w-[900px]">
                 <div className="flex w-full flex-col gap-space-2 text-primary sm:flex-row sm:items-end sm:justify-between sm:gap-space-4">
-                  <h3 className="text-h2">KOMPaaS</h3>
+                  <h3 className="text-h2">VTB</h3>
                   <Link
                     href="/work"
                     prefetch={false}
