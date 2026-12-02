@@ -1057,7 +1057,7 @@ export function CaseStudyPage() {
           </Link>
           <Link href="/work" className="group shrink-0">
             <span className="link-underline">
-              Кейс KOMPaaS →
+              Кейс VTB →
             </span>
           </Link>
         </motion.nav>
